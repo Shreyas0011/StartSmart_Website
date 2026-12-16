@@ -863,14 +863,18 @@ html[data-theme='dark'] .nav:not(.menu-open) .nav-link[aria-current='true'] {
   max-width: 46ch;
 }
 .team-grid {
+  --team-gap: clamp(16px, 2vw, 24px);
   list-style: none;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(16px, 2vw, 24px);
-  max-width: 1040px;
-  margin-top: clamp(24px, 3.6svh, 40px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--team-gap);
+  max-width: 1080px;
+  margin: clamp(24px, 3.6svh, 40px) auto 0;
 }
 .member {
+  flex: 0 1 calc((100% - 2 * var(--team-gap)) / 3);
+  min-width: 0;
   display: flex;
   flex-direction: column;
   padding: 14px 14px 22px;
@@ -962,13 +966,13 @@ html[data-theme='dark'] .nav:not(.menu-open) .nav-link[aria-current='true'] {
   .founder-figure { max-width: 210px; }
 }
 @media (max-width: 960px) {
-  .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .member { flex: 0 1 calc((100% - var(--team-gap)) / 2); }
 }
 @media (max-width: 860px) {
   .team-core-head { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
-  .team-grid { grid-template-columns: 1fr; }
+  .member { flex: 1 1 100%; }
 }
 
 /* --- Our work: case study cards ------------------------------------------- */
@@ -3732,7 +3736,6 @@ html.tech-type .area-card h3 { font-size: calc(var(--text-xl) * 0.92); }
   .pillars { grid-template-columns: 1fr; }
   .work.is-stacked .service { padding: clamp(22px, 3.6vw, 32px); }
   .work.is-stacked .service h3 { max-width: none; }
-  .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-bottom { padding-bottom: calc(20px + env(safe-area-inset-bottom)); }
 }
 
@@ -3783,7 +3786,6 @@ html.tech-type .area-card h3 { font-size: calc(var(--text-xl) * 0.92); }
   .work-intro h2,
   .footer-cta h2 { font-size: clamp(2rem, 8.6vw, 2.8rem); }
   .wordmark-layer { font-size: clamp(2.8rem, calc((100vw - 32px) / 5.3), 5.6rem); }
-  .team-grid { grid-template-columns: 1fr; }
   .footer-bottom {
     flex-direction: column;
     align-items: flex-start;
@@ -3797,7 +3799,6 @@ html.tech-type .area-card h3 { font-size: calc(var(--text-xl) * 0.92); }
 
 /* 6. Compact smartphones (<= 480px) */
 @media (max-width: 480px) {
-  .team-grid { grid-template-columns: 1fr; }
   .btn { width: 100%; max-width: 320px; }
   .work-foot .btn,
   .case-more .btn,

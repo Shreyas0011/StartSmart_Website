@@ -34,4 +34,16 @@ export const team = [
     photo: '/team/akash.jpg',
     focus: 'Full-stack feature development, backend services, testing, and deployment workflows.',
   },
+  {
+    name: 'Shradha KT',
+    role: 'Creative Designer',
+    photo: '/team/shradha.jpg',
+    focus: 'Visual identity, brand storytelling, campaign creative, and digital design systems.',
+  },
+  {
+    name: 'Sasha Jayaram',
+    role: 'Sales Lead - Advanced Products',
+    photo: '/team/sasha.jpg',
+    focus: 'Enterprise client partnerships, advanced product solutions, and consultative growth.',
+  },
 ];
