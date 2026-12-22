@@ -23,12 +23,6 @@ export const team = [
     focus: 'Product architecture, full-stack web platforms, UI systems, and end-to-end delivery.',
   },
   {
-    name: 'Gagan G',
-    role: 'Full Stack Developer',
-    photo: '/team/gagan.jpg',
-    focus: 'Frontend interfaces, REST APIs, database integrations, and responsive web engineering.',
-  },
-  {
     name: 'A Akash',
     role: 'Full Stack Developer',
     photo: '/team/akash.jpg',
@@ -45,5 +39,23 @@ export const team = [
     role: 'Sales Lead - Advanced Products',
     photo: '/team/sasha.jpg',
     focus: 'Enterprise client partnerships, advanced product solutions, and consultative growth.',
+  },
+  {
+    name: 'Minchushree AP',
+    role: 'Engagement Programs',
+    photo: '/team/minchushree.jpg',
+    focus: 'Community initiatives, engagement programs, partner outreach, and brand experiences.',
+  },
+  {
+    name: 'Aniketh Chikkamath',
+    role: 'Associate - Revenue Growth',
+    photo: '/team/aniketh.jpg',
+    focus: 'Revenue pipelines, outbound growth initiatives, client acquisition, and commercial execution.',
+  },
+  {
+    name: 'Aryan Prasad',
+    role: 'Senior Associate',
+    photo: '/team/aryan.jpg',
+    focus: 'Strategic operations, client delivery coordination, cross-functional execution, and account growth.',
   },
 ];
