@@ -58,4 +58,10 @@ export const team = [
     photo: '/team/aryan.jpg',
     focus: 'Strategic operations, client delivery coordination, cross-functional execution, and account growth.',
   },
+  {
+    name: 'Tarun Prasad',
+    role: 'Director of Photography',
+    photo: '/team/tarun.jpg',
+    focus: 'Cinematography, visual storytelling, lighting direction, and commercial film production.',
+  },
 ];
